@@ -1,0 +1,33 @@
+# Personlig middagsbase.
+# Legg til retter fortløpende. Ingredienser kan stå tomt til vi trenger handleliste.
+
+middager:
+  - id: taco
+    navn: Taco
+    tid_min: 25
+    aktiv_tid_min: 20
+    kategori: hverdag
+    tags: [rask, barnevennlig, fleksibel]
+    passer_nar: "Når det må være enkelt, sosialt og forutsigbart."
+    notater: "Kan varieres med kjøttdeig, kylling, bønner eller rester."
+    ingredienser: []
+
+  - id: pasta-med-kjottdeig
+    navn: Pasta med kjøttdeig og tomatsaus
+    tid_min: 30
+    aktiv_tid_min: 20
+    kategori: hverdag
+    tags: [rask, barnevennlig, restemat]
+    passer_nar: "God standardmiddag på vanlige hverdager."
+    notater: "Lag gjerne ekstra saus til rester."
+    ingredienser: []
+
+  - id: laks-ris-og-gronnsaker
+    navn: Laks med ris og grønnsaker
+    tid_min: 30
+    aktiv_tid_min: 15
+    kategori: hverdag
+    tags: [fisk, enkel, sunn]
+    passer_nar: "Når det trengs en enkel fiskemiddag uten mye aktiv jobb."
+    notater: "Fungerer godt med ovnsbakt laks og frosne grønnsaker."
+    ingredienser: []
